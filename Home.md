@@ -92,10 +92,6 @@ using (var workbook = application.CreateOrOpen(workbookFilename))
 ```
 The snippet is from the project TableSync.Samples in the [TableSync repository on github.com](https://github.com/dibrosoft/TableSync). The project contains more samples and will grow with time. At the moment this project is, besides this text, the main source for documentation.
 
-## Contribution
-
-This project is in his early stage with a limited number of invited users. Please wait with your contribution until the first stable version is available.
-
 ## License
 
 The project is licensed under the MIT License.
