@@ -2,9 +2,9 @@
 
 Welcome to the TableSync wiki!
 
-TableSync is a set of two components to synchronize data between Microsoft SQL Server and Excel files in OpenXML format (xlsx).
+TableSync is a set of two packages to synchronize data between Microsoft SQL Server and Excel files in OpenXML format (xlsx).
 
-The two components are:
+The two packages are:
 * TableSync - a .NET Standard Library to work as component in other programs.
 * tsync - a .NET Core Global Tool to work at the commandline.
 
@@ -41,7 +41,7 @@ With this the following covers the installation and first steps with *tsync*.
 
 ```
 # installation of tsync
-dotnet tool install --global TableSync.Cli --version 1.0.0-rc.2
+dotnet tool install --global TableSync.Cli
 
 # exploring the verbs of tsync
 tsync --help
