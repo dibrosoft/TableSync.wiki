@@ -76,8 +76,6 @@ You can edit the workbook: Introduce formatting or move the named ranges around.
 
 To start with TableSync you need Visual Studio IDE or Code, configured to use nuget packages from nuget.org.
 
-At the moment the project TableSync is in an early stage. Therefore you have to "Include Prerelease" when searching for "TableSync" in the Nuget installation dialog of Visual Studio IDE.
-
 TableSync is a multi-targeted .NET Standard library. Currently it targets .NET Standard, Version 2.0 and 2.1. 
 
 Here is a short C# snippet showing a simple download.
